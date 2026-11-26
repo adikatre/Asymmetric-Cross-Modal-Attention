@@ -74,7 +74,7 @@ for path in pathlib.Path('/proc').glob('[0-9]*/cmdline'):
     try: command=path.read_bytes().replace(bytes([0]),b' ').decode()
     except (OSError,UnicodeError): continue
     if 'ACMA_WATCHDOG_PROBE' in command: continue
-    if (any('/tools/colab/'+name in command for name in ('pipeline.py','reviewer_controls.py','setup_runtime.py'))
+    if (any('/tools/colab/'+name in command for name in ('pipeline.py','reviewer_controls.py','cached_resume.py','run_cached_resume.py','setup_runtime.py'))
             or 'ACMA_TRANSFER_HASH_MISMATCH' in command
             or ('pip install' in command and 'torch==2.14.0' in command)
             or 'unittest discover -s tools/colab' in command):
@@ -321,7 +321,7 @@ print('ACMA_REMOTE_IMAGES_REBUILT_OK',flush=True)
             return
         argv = [self.args.colab, "exec", "-s", self.args.session, "--timeout", "0",
                 "--env", "ACMA_MODE=campaign", "--env", "ACMA_SESSION=" + self.args.session,
-                "-f", str(self.repo / "tools/colab/bootstrap.py")]
+                "-f", str(getattr(self.args, "training_entrypoint", None) or self.repo / "tools/colab/bootstrap.py")]
         for attempt in (1, 2):
             # Record intent before spawning. No retry follows an uncertain
             # remote state; require positive evidence that no job is running.
@@ -510,6 +510,7 @@ def main(argv=None):
     parser.add_argument("--local-timeout", type=int, default=24 * 3600)
     parser.add_argument("--transfer-timeout", type=int, default=4 * 3600)
     parser.add_argument("--stage-images-mode", choices=("upload", "rebuild"), default="upload")
+    parser.add_argument("--training-entrypoint", type=Path)
     parser.add_argument("--monitor-timeout", type=int, default=30 * 3600)
     parser.add_argument("--watchdog", action="store_true")
     args = parser.parse_args(argv)

@@ -1,0 +1,30 @@
+{
+  "path": "/content/acma/data/vqa_frozen_features_dcfce3a81574.h5",
+  "size_bytes": 77632514644,
+  "sha256": "c21854775d9073be9fc869c5d7c4b20eb5b1cb6e1e954513b1d4a6034be0754c",
+  "feature_cache_config_sha256": "dcfce3a815741ebf0517fbd75c324cc3061335baf91d05d19ec1e9767f008a04",
+  "feature_cache_config": {
+    "format": "raw_hidden_fp16_v1",
+    "preprocess": "clip_center_crop_v1",
+    "image_encoder": "openai/clip-vit-base-patch32",
+    "image_size": 224,
+    "image_hidden_dim": 768,
+    "text_encoder": "roberta-base",
+    "text_hidden_dim": 768,
+    "question_length": 20,
+    "num_answers": 3000,
+    "max_samples": null,
+    "vocab_sha256": "430e85b62d5fb626911caf1340730d92d98cf6ec5b21e4959f1af0a722f2e21a",
+    "data_fingerprint": {
+      "v2_mscoco_train2014_annotations.json": "770d2d3980e7838d6186082e0ddeddd804014c390ae45a592e996d6baf841d92",
+      "v2_mscoco_val2014_annotations.json": "0564650e712b34c246e4ad142894692bf2e45dee8e9cc6ebb2cedbe85731c4bf",
+      "v2_OpenEnded_mscoco_train2014_questions.json": "cb671e77b52a86fc3722b2a0ffc456c8199240391bfd97eaf2d850448404845c",
+      "v2_OpenEnded_mscoco_val2014_questions.json": "f34d9c9909dea76700d361baddd63dd47b4494945097459b542d9fe840244811"
+    }
+  },
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  }
+}

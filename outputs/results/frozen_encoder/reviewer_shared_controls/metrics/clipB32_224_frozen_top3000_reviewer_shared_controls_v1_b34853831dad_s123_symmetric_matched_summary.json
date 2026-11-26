@@ -1,0 +1,33 @@
+{
+  "seed": 123,
+  "model_type": "symmetric_matched",
+  "run_name": "clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched",
+  "config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+  "metric_version": "vqa_official_leave_one_out_v1",
+  "epochs_completed": 12,
+  "stopped_early": false,
+  "best_epoch": 12,
+  "best_subset_vqa_acc": 59.28299926757813,
+  "full_val_metrics": {
+    "val_loss": 0.001170689086237127,
+    "val_vqa_acc": 58.937785159129284,
+    "val_vqa_acc_top1000": 58.51866514611562
+  },
+  "full_val_questions": 214354,
+  "training_gpu_hours": 0.33368823696833716,
+  "evaluation_gpu_hours": 0.006010725745555747,
+  "checkpoint": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_best.pt",
+  "predictions": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_val_predictions.npz",
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  },
+  "operational_resume": {
+    "io_backend": "exact_image_dedup_readonly_ram_v1",
+    "parent_config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+    "driver_sha256": "f3142fef738dfcc066f44164b08bf788bb96231d94ecc3c7f35f8365f17998ea",
+    "memory_module_sha256": "11c93aaf2bf3fd9d00656a6aa9d7e1d01714f71b84955ccaef37e1143785c972",
+    "timing_interpretation": "Training wall times span storage backends and cannot be attributed to architecture. The original synchronized GPU-only profile is unchanged."
+  }
+}
