@@ -46,13 +46,8 @@ artifacts/
 .codex/
 .agents/
 .claude/
+.aws/
 
 # Operating system files
 .DS_Store
 Thumbs.db
-
-docs/*.tex
-*.tex
-docs/paper/
-
-paper/
