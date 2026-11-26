@@ -54,3 +54,5 @@ Thumbs.db
 docs/*.tex
 *.tex
 docs/paper/
+
+paper/
