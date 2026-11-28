@@ -135,7 +135,7 @@ belowskip=0.5em
 %%==================================%%
 
 \abstract{
-Images and text can play distinct functional roles in multimodal reasoning: a question specifies what information is needed, while an image provides evidence for answering it. To investigate when modeling these differences benefits learning, this study compares two fusion architectures: symmetric fusion, which shares cross-attention parameters across image-to-text and text-to-image interactions, and asymmetric fusion, which uses independent cross-attention modules, allowing each direction to specialize for a different functional role in multimodal reasoning. We include a parameter-matched symmetric control to distinguish the benefits of directional specialization from those of increased fusion capacity; \rev{unless noted otherwise, all symmetric results below use this control}. We evaluate these architectures on three benchmarks: CLEVR and VQA v2.0 for visual question answering, and Flickr30k for image-text retrieval. Experiments include frozen and fine-tuned encoders, multiple random seeds, modality-blind ablations, and question-type analysis. \rev{Our findings suggest} that asymmetric fusion is more effective when modalities serve distinct functional roles, such as in visual question answering (VQA), whereas symmetric fusion remains competitive when their roles are more balanced, as in image–text retrieval. \rev{However, the datasets, objectives and training setups differ across these tasks, so we treat this account as a hypothesis.} With frozen encoders, asymmetric fusion outperforms the parameter-matched symmetric architecture on VQA tasks by 5.27 and 0.48 percentage points on CLEVR and VQA v2.0 datasets, respectively. \textcolor{blue}{Adi: On VQA v2.0 with frozen encoders, the parameter-matched sequential symmetric control outperformed asymmetric in all three seeded runs, by 0.35 percentage points on average.} However, for balanced image–text retrieval on Flickr30k, the parameter-matched symmetric architecture performs better by 6.3 and 6.2 percentage points in Recall@1 for image-to-text and text-to-image retrieval, respectively. These findings \rev{suggest that the benefit of direction-specific attention may depend on the task, under the tested configurations.}
+Images and text can play distinct functional roles in multimodal reasoning: a question specifies what information is needed, while an image provides evidence for answering it. To investigate when modeling these differences benefits learning, this study compares two fusion architectures: symmetric fusion, which shares cross-attention parameters across image-to-text and text-to-image interactions, and asymmetric fusion, which uses independent cross-attention modules, allowing each direction to specialize for a different functional role in multimodal reasoning. We include a parameter-matched symmetric control to distinguish the benefits of directional specialization from those of increased fusion capacity; \rev{unless noted otherwise, all symmetric results below use this control}. We evaluate these architectures on three benchmarks: CLEVR and VQA v2.0 for visual question answering, and Flickr30k for image-text retrieval. Experiments include frozen and fine-tuned encoders, multiple random seeds, modality-blind ablations, and question-type analysis. \rev{We examine the hypothesis} that asymmetric fusion is more effective when modalities serve distinct functional roles, such as in visual question answering (VQA), whereas symmetric fusion remains competitive when their roles are more balanced, as in image–text retrieval. \rev{However, the datasets, objectives and training setups differ across these tasks, so we treat this account as a hypothesis.} With frozen encoders, asymmetric fusion outperforms the parameter-matched symmetric architecture on VQA tasks by 5.27 and 0.48 percentage points on CLEVR and VQA v2.0, respectively. \textcolor{blue}{Adi: On VQA v2.0 with frozen encoders, the parameter-matched sequential symmetric control outperformed asymmetric in all three seeded runs, by 0.35 percentage points on average.} However, for balanced image–text retrieval on Flickr30k, the parameter-matched symmetric architecture performs better by 6.3 and 6.2 percentage points in Recall@1 for image-to-text and text-to-image retrieval, respectively. These findings \rev{suggest that the benefit of direction-specific attention may depend on the task, under the tested configurations.}
 }
 
 \keywords{ Multimodal learning, Cross-modal attention, Asymmetric fusion, Vision-language reasoning, Image-text retrieval}
@@ -164,7 +164,7 @@ An important architectural choice is whether opposite directions of cross-modal 
 
     \centering \includegraphics[width=0.9\linewidth]{medical-example.png}
 
-    \caption{\footnotesize Using a medical visual question answering (VQA) example, we illustrate that the two directions of multimodal interaction can serve different roles. In text-to-image interaction ($T \rightarrow I$), the clinical question guides the model to localize image regions that contain evidence relevant to the query (context-guided visual localization). In contrast, image-to-text interaction ($I \rightarrow T$) uses visual evidence to identify, disambiguate, and interpret the most relevant concepts within the question (evidence-guided semantic interpretation). \textbf{Text → Image}: ``Where in the image should I look?''
+    \caption{\footnotesize \rev{Conceptual illustration} of a medical visual question answering (VQA) example; we illustrate that the two directions of multimodal interaction can serve different roles. In text-to-image interaction ($T \rightarrow I$, \rev{$B \rightarrow A$}), the clinical question guides the model to localize image regions that contain evidence relevant to the query (context-guided visual localization). In contrast, image-to-text interaction ($I \rightarrow T$, \rev{$A \rightarrow B$}) uses visual evidence to identify, disambiguate, and interpret the most relevant concepts within the question (evidence-guided semantic interpretation). \textbf{Text → Image}: ``Where in the image should I look?''
 \textbf{Image → Text}: ``What medical finding best explains what I see?''}
     \label{example}
 \vspace{-0.5cm}
@@ -215,6 +215,12 @@ The main contributions of this work are as follows:
 A major research focus in multimodal learning is aligning different modalities in a shared embedding space to support transferable representations and cross-modal matching. Examples include CLIP for image--text alignment~\cite{radford2021learning}, ImageBind and LanguageBind for alignment across additional modalities~\cite{girdhar2023imagebind,zhu2024languagebind}, and SigLIP~2 for improved vision--language representations through combined alignment, captioning, and self-supervised objectives~\cite{tschannen2025siglip2}. However, matching independently encoded embeddings does not explicitly model how individual elements of one input condition the interpretation of another. 
 
 Cross-modal attention enables fine-grained interactions by allowing features from one modality to attend to relevant features in another. Existing approaches emphasize visual--textual relationship learning, as in LXMERT and deep modular co-attention networks~\cite{tan2019lxmert,yu2019deep}; efficient information exchange, as in LAVisH~\cite{lin2023lavish}; or structured intra- and inter-modal relationships, as in MutualFormer and CrossFormer~\cite{wang2024mutualformer,crossformer}. These methods establish useful interaction mechanisms, but provide limited evidence about when opposite attention directions should share parameters under a matched fusion parameter budget. 
+
+\begin{revision}
+LXMERT~\cite{tan2019lxmert} shares one cross-attention module across both directions within a cross-modality layer and retains separate self-attention and feed-forward modules for vision and language.
+ViLBERT~\cite{lu2019vilbert} uses two modality streams that interact through co-attention, with separate query, key, and value projections.
+METER~\cite{dou2022meter} compares co-attention with merged attention and evaluates encoder choices that include CLIP vision encoders and RoBERTa. Our study focuses on whether opposite directions share parameters in downstream fusion, including a comparison at the same fusion parameter count.
+\end{revision}
 
 Asymmetric multimodal architectures account for differences in modality structure, information content, or computational requirements. Examples include mPLUG for vision--language pretraining~\cite{li2022mplug}, AsymFormer for RGB-D semantic segmentation~\cite{du2024asymformer}, and asymmetric attention fusion for remote-sensing pretraining~\cite{aafremotesensing}. Their asymmetry can take the form of different processing pathways, unequal encoder capacities, or modality-specific fusion operations.
 
@@ -425,14 +431,15 @@ the other exclusively to $B \rightarrow A$.
 
 For each interaction direction, both symmetric blocks process the same query, key, and value independently. Neither block receives the other's representations. Each block's outputs are averaged to produce the output for that direction. \rev{On Flickr30k, the parameter-matched control instead stacks two shared blocks sequentially, without averaging.} \textcolor{blue}{For VQA v2.0 with frozen encoders, we also evaluate a single-block control and a sequential control. The single-block control applies the same block once in each direction. The sequential control uses two distinct blocks shared across both directions. In each direction, the first block updates the query and the second block processes the updated query. Both blocks use the original projected tokens of the opposite modality as keys and values.}
 
-\textcolor{blue}{Each VQA v2.0 block has 3,153,408 learned parameters. The single-block control applies its block twice per example, reusing the same weights, and has half as many fusion parameters as the asymmetric model. The parallel and sequential shared variants each apply both blocks in both directions, for four applications per example. All three two-block variants have 6,306,816 fusion parameters.}
+\rev{Each VQA v2.0 block has 3,153,408 learned parameters. The single-block control applies its block twice per example, reusing the same weights, and has half as many fusion parameters as the asymmetric model. The parallel and sequential shared variants each apply both blocks in both directions, for four applications per example. All three two-block variants have 6,306,816 fusion parameters.
+Each modality projection has 393,728 parameters, and the answer classifier has 2,063,800. With frozen encoders, the trainable totals are 6,004,664 for the single-block control and 9,158,072 for each two-block variant. The frozen encoders have 212,101,632 parameters in total.}
 
 Parameter sharing does not imply identical attention weights or
 outputs, because the query and key--value inputs differ between
 directions. This design gives the symmetric architecture a fusion
 parameter budget comparable to that of the asymmetric model while
 retaining shared directional transformations.
-Within each dataset and encoder setting, the two architectures use
+Within each dataset and encoder setting, the rev{fusion} architectures use
 the same encoders, projection dimensions, task head, optimizer,
 data splits, training schedule, and evaluation procedure.
 The comparison therefore assesses whether independent directional
@@ -459,13 +466,14 @@ then produces the prediction:
 \[
 \widehat{y} = g(\mathbf{r}^{AB}).
 \]
-For visual question answering, the head predicts an answer class.
+For visual question answering, the head predicts an answer class. For VQA v2.0, image pooling averages the 49 spatial tokens and excludes the class token. The class token is present during cross-attention. Text pooling averages the non-padding positions, including the tokenizer's special tokens.
 For image--text retrieval, it produces a compatibility score for
 each candidate image--caption pair.
 
 \section{Implementation}
 
 For VQA v2.0, we use the CLIP ViT-B/32 vision encoder.
+
 For CLEVR and Flickr30k, we use a ViT-B/16 vision encoder.
 At an input resolution of $224 \times 224$, ViT-B/32 divides
 each image into 49 non-overlapping $32 \times 32$ patches,
@@ -495,10 +503,26 @@ passed to a task-specific prediction head.
 
 For visual question answering, the prediction head is an
 MLP classifier with dropout and a final linear layer that
-produces answer-class scores. The answer space contains 28 classes for CLEVR and the 3,000 most frequent training answers for VQA v2.0. For image--text retrieval, the head
+produces answer-class scores. The answer space contains 28 classes for CLEVR and the 3,000 most frequent training answers for VQA v2.0. \rev{The VQA classifier maps the 1,024-dimensional concatenation to 512 hidden units with ReLU and dropout, then to 3,000 answer logits.} For image--text retrieval, the head
 produces a compatibility score for each image--caption pair, which is used to rank candidate matches.
 
-
+\paragraph{VQA targets and batch sampling.}
+\begin{revision}
+For VQA v2.0, the vocabulary contains the 3,000 most frequent normalized
+\texttt{multiple\_choice\_answer} labels in the training annotations.
+For each answer class \(a\), the training target is
+\(\min(c(a)/3,1)\), where \(c(a)\) is its count among the ten
+normalized annotator answers. We use binary cross-entropy with
+logits, averaged over the batch and answer dimensions. We exclude
+training questions with no in-vocabulary annotator answer.
+Validation retains every question and uses the official consensus
+score. A question with no in-vocabulary answer receives zero credit
+because predictions are restricted to the training vocabulary.
+Training examples are shuffled each epoch using a dedicated
+generator seeded by the run seed plus \(1{,}000{,}003\) times the
+epoch number. This gives the compared variants the same example
+order and batch composition for each paired seed.
+\end{revision}
 
 \subsection{Hyperparameter Configuration}
 
@@ -843,7 +867,7 @@ points with fine-tuned encoders.
 \centering
 \small
 \caption{VQA v2.0 validation accuracy (\%) on 214,354 questions.
-Results are mean $\pm$ standard deviation across three paired
+Results are mean $\pm$ \rev{sample} standard deviation across three paired
 seeds. Sym.\ denotes the parallel symmetric control, which matches 
 the asymmetric model's fusion parameter count.
 Gain is the paired asymmetric-minus-symmetric difference
@@ -870,7 +894,37 @@ Fine-tuned
 \end{tabular}
 \end{table}
 
+\begin{revision}
+Table~\ref{tab:vqa_original_paired} gives the original comparison's per-seed accuracy and selected epochs. Each gain is the difference between the Asymmetric and Symmetric model's scores. For each checkpoint pair, the 95\% interval uses 2,000 paired bootstrap resamples of validation images with seed 2026. Each sample is conducted with replacement. These intervals describe evaluation uncertainty based on the trained checkpoints. 
+The sample standard deviations in Table~\ref{tab:vqa_answer_prediction} describe variation across training seeds. Exploratory 95\% paired \(t\) intervals for the mean gain across training seeds are $[0.021, 0.944]$ points for frozen encoders and $[-0.154, 0.621]$ points for fine-tuned encoders. Each interval is based on three paired seeds (7, 42, and 123).
+
+\end{revision}
+
+\begin{table}[!htb]
+\centering
+\small
+\caption{\rev{Per-seed full-validation results for the  VQA v2.0 comparison. Sym.\ denotes the parallel shared control. Gains and conditional 95\% image-bootstrap confidence intervals (CIs) are in percentage points.}}
+\label{tab:vqa_original_paired}
+{\color{revisionblue}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrcr@{}}
+\toprule
+Setting & Seed & Sym. & Asym. & Gain & Conditional 95\% CI & Best epochs \\
+\midrule
+Frozen & 7 & 59.50 & 59.86 & +0.36 & $[0.223, 0.510]$ & 12/12 \\
+Frozen & 42 & 59.21 & 59.91 & +0.70 & $[0.549, 0.856]$ & 12/12 \\
+Frozen & 123 & 59.15 & 59.54 & +0.39 & $[0.224, 0.544]$ & 12/11 \\
+\midrule
+Fine-tuned & 7 & 65.38 & 65.50 & +0.12 & $[-0.008, 0.249]$ & 11/12 \\
+Fine-tuned & 42 & 65.20 & 65.62 & +0.41 & $[0.279, 0.545]$ & 9/12 \\
+Fine-tuned & 123 & 65.31 & 65.48 & +0.17 & $[0.035, 0.302]$ & 10/11 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
 \paragraph{Additional frozen VQA v2.0 controls.}
+
 \begin{revision}
 We trained all four fusion variants on an NVIDIA L4 using
 cached features from the same frozen CLIP ViT-B/32 and RoBERTa-base
@@ -891,12 +945,10 @@ sharing scored higher than parallel sharing.
 
 We profiled the cached-feature head on the L4 using ten
 synchronized measurements after five warmup steps, at batch size
-2,048 with FP16. Forward timing includes loss computation.
+2,048 with FP16 autocast. Forward timing includes loss computation.
 Training-step timing also includes backward propagation and the
 optimizer update. Both timings exclude data loading and feature
-extraction. Epoch wall times include both disk-constrained and RAM-constrained
-feature loading, so we compare architecture costs using the
-synchronized measurements.
+extraction. Some epochs loaded cached features from disk, while others kept them in RAM, so we compare architecture costs using the GPU step timings.
 
 The analytical forward FLOP counts use 50 image tokens, 20 text
 tokens, a fusion dimension of 512, and a feed-forward width of
@@ -952,7 +1004,11 @@ predictions against hidden reference answers. For each
 architecture and encoder setting, we first select the
 highest-scoring epoch within each seed using the fixed
 validation subset, then select the highest-scoring seed
-using the same criterion. The selected checkpoint generates
+using the same criterion. \rev{The frozen symmetric and asymmetric
+checkpoints use seeds 7 and 42, respectively, both at epoch 12. The
+fine-tuned checkpoints both use seed 42, at epochs 9 and 12,
+respectively. We export predictions directly from these checkpoints.}
+The selected checkpoint generates
 one answer per test question, and predictions are submitted
 as a JSON file containing question identifiers and predicted
 answers. Scoring follows the official VQA answer-normalization
@@ -1015,6 +1071,8 @@ image features are replaced with zeros. In the text-blind condition,
 question features are withheld from the fusion module.
 For each checkpoint, we compare these conditions with its
 full-input accuracy on the same evaluation set.
+\rev{Because the models were trained with both modalities, these input
+replacements measure sensitivity to the removed modality.}
 A decrease in accuracy indicates sensitivity to the removed
 modality. 
 
@@ -1068,6 +1126,8 @@ Fine-tuned & Text-blind  & 7.01  & 7.01  \\
 \noindent \textbf{VQA v2.0 results.}
 Table~\ref{tab:vqa_modality_ablation} reports accuracy on
 the fixed 10,000-question validation subset.
+\rev{For frozen models, we zeroed the cached features of the withheld modality. For fine-tuned models, we zeroed the image input or replaced all question tokens with padding tokens. In both text-blind settings, the attention mask was set to all ones.}
+\rev{The frozen asymmetric checkpoint scored 7.14 percentage points higher than the symmetric checkpoint in the text-blind condition. This shows that the asymmetric checkpoint is slightly stronger at determining the correct answer based on the image input.}
 Both architectures show substantial decreases when either
 modality is withheld. Removing image features reduces accuracy
 by 35.12 and 36.84 percentage points for the frozen symmetric
@@ -1346,7 +1406,7 @@ strengthen the complementary retrieval and ablation analyses.
 \section{Conclusion}
 This study investigated when independently parameterizing opposite directions of cross-modal attention benefits vision--language learning. We compared asymmetric fusion with a parameter-matched symmetric architecture on CLEVR and VQA v2.0 for visual question answering and Flickr30k for image--text retrieval. These comparisons assessed the benefits of direction-specific parameters while controlling the number of learned fusion parameters.
 
-The results show that the benefits depend on the task, dataset, and evaluated settings. With frozen encoders, asymmetric fusion improves CLEVR accuracy by 5.27 percentage points over the parameter-matched symmetric baseline, with consistent gains across paired random seeds. The improvement in the original VQA v2.0 \textcolor{blue}{comparison with parallel sharing} is smaller, at 0.48 percentage points. The parameter-matched sequential shared control exceeds asymmetric fusion in all three seeds, by 0.35 percentage points on average for VQA v2.0. In contrast, symmetric fusion performs better on Flickr30k, exceeding asymmetric fusion by 6.3 and 6.2 percentage points in image-to-text and text-to-image Recall@1, respectively. These findings support independent directional parameters for some forms of question-guided visual reasoning while demonstrating that shared parameters remain a competitive choice for image--caption matching.
+The results show that the benefits depend on the task, dataset, and evaluated settings. With frozen encoders, asymmetric fusion improves CLEVR accuracy by 5.27 percentage points over the parameter-matched symmetric baseline, with consistent gains across paired random seeds. The improvement in the original VQA v2.0 \textcolor{blue}{comparison with parallel sharing} is smaller, at 0.48 percentage points. The parameter-matched sequential shared control exceeds asymmetric fusion in all three seeds, by 0.35 percentage points on average for VQA v2.0. In contrast, symmetric fusion performs better on Flickr30k, exceeding asymmetric fusion by 6.3 and 6.2 percentage points in image-to-text and text-to-image Recall@1, respectively. These findings support independent directional parameters for some forms of question-guided visual reasoning while demonstrating that shared parameters remain a competitive choice for image--caption matching. \rev{The hypothesis that modality roles explain these differences requires direct testing. The frozen VQA v2.0 comparison also shows that the relative accuracy of asymmetric fusion depends on which shared control is used.}
 
 Overall, directional parameterization is an architectural choice whose value should be evaluated in the context of the downstream task. Future work will evaluate broader datasets and modalities, and investigate adaptive fusion mechanisms that combine shared and direction-specific processing.
 
