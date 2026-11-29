@@ -483,6 +483,10 @@ resulting in 50 and 197 visual tokens, respectively.
 For all three datasets, we use RoBERTa-base to obtain
 contextualized token-level representations of the input
 question or caption.
+\rev{For VQA v2.0, we cap questions at 20 tokens, including RoBERTa's
+start and end tokens. Before any answer-vocabulary filtering, 438 of
+443,757 training questions (0.099\%) and 208 of 214,354 validation
+questions (0.097\%) exceeded this limit and were truncated.}
 
 Before fusion, learnable linear projection layers map the
 visual and textual encoder outputs to a common
@@ -895,7 +899,7 @@ Fine-tuned
 \end{table}
 
 \begin{revision}
-Table~\ref{tab:vqa_original_paired} gives the original comparison's per-seed accuracy and selected epochs. Each gain is the difference between the Asymmetric and Symmetric model's scores. For each checkpoint pair, the 95\% interval uses 2,000 paired bootstrap resamples of validation images with seed 2026. Each sample is conducted with replacement. These intervals describe evaluation uncertainty based on the trained checkpoints. 
+Table~\ref{tab:vqa_original_paired} gives the original comparison's per-seed accuracy and selected epochs. Each gain is the difference between the Asymmetric and Symmetric model's scores. For each checkpoint pair, the 95\% interval uses 2,000 paired bootstrap resamples of validation images with seed 2026. Each sample is conducted with replacement. These intervals describe evaluation uncertainty based on the trained checkpoints. The paired 95\% image-bootstrap confidence interval for fine-tuned seed 7 includes zero.
 The sample standard deviations in Table~\ref{tab:vqa_answer_prediction} describe variation across training seeds. Exploratory 95\% paired \(t\) intervals for the mean gain across training seeds are $[0.021, 0.944]$ points for frozen encoders and $[-0.154, 0.621]$ points for fine-tuned encoders. Each interval is based on three paired seeds (7, 42, and 123).
 
 \end{revision}
@@ -1376,7 +1380,7 @@ support a task-dependent assessment of directional
 parameterization under the tested configurations.
 
 
-\subsection{Objective 5: Relation to Large-Scale Multimodal Baselines}
+\subsection{Objective 5: Context from Large-Scale Multimodal Models}
 
 Recent large-scale multimodal systems have achieved strong performance by combining massive pretraining datasets, large vision and language backbones, and substantial computational resources. For example, CLIP learns transferable image-text representations from 400 million image-text pairs~\cite{radford2021learning}; Flamingo enables few-shot vision-language learning over interleaved image, video, and text inputs~\cite{alayrac2022flamingo}; BLIP-2 connects frozen image encoders with frozen large language models through a lightweight Querying Transformer~\cite{li2023blip2}; and LLaVA demonstrates the effectiveness of visual instruction tuning for general-purpose multimodal understanding~\cite{liu2023visual}. These models provide important reference points for multimodal learning, but directly competing with them is difficult under the limited computational and data resources available in this study. Our goal is therefore not to outperform large-scale foundation models, but to isolate a specific architectural question: whether opposite directions of cross-modal interaction should share parameters. \rev{Our experiments compare specific shared and direction-specific fusion designs under the training and evaluation conditions reported above.}
 
@@ -1389,7 +1393,7 @@ Despite the encouraging results, several limitations warrant further investigati
 
 \textcolor{blue}{Adi: Matching fusion parameters leaves differences in block applications, query depth, and aggregation in our control. On frozen VQA v2.0, the sequential and parallel shared controls have the equal parameter counts and block applications, but differ in both depth and accuracy. The single-block frozen baseline also changes the parameter budget. These comparisons do not isolate directional specialization. Across benchmarks, the datasets, encoders, objectives, and training settings also vary. The hypothesis that modality roles help explain differences in fusion performance across benchmarks requires further analysis.}
 
-The strongest improvements are observed on CLEVR, a synthetic benchmark with controlled language and visual scenes. Although this setting supports the evaluation of compositional reasoning, it limits generalization to natural-image question answering. Our VQA v2.0 evaluation provides evidence in a natural-image setting, but the smaller gains indicate that the benefits vary across datasets. Evaluation on additional natural-image VQA benchmarks would help clarify when direction-specific parameterization is beneficial.
+The greatest improvements are observed on CLEVR, a synthetic benchmark with controlled language and visual scenes. Although this setting supports the evaluation of compositional reasoning, it limits generalization to natural-image question answering. Our VQA v2.0 evaluation provides evidence in a natural-image setting, but the smaller gains indicate that the benefits vary across datasets. Evaluation on additional natural-image VQA benchmarks would help clarify when direction-specific parameterization is beneficial.
 
 Computational resource constraints limited multi-seed evaluation
 to the primary question-answering comparison. This evaluation
