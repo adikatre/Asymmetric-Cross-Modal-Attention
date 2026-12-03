@@ -52,3 +52,5 @@ Thumbs.db
 docs/*.tex
 *.tex
 docs/paper/
+/paper/
+/paper_camera_ready/

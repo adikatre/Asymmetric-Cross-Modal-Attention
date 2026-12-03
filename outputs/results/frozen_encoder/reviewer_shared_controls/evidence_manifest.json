@@ -1,0 +1,382 @@
+{
+  "exported_at": "2026-11-18T10:05:13.476674+00:00",
+  "campaign": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram",
+  "manifest_complete": true,
+  "verified_artifact_receipts": 484,
+  "metric_files_byte_hash_verified": 62,
+  "files": [
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_config.json",
+      "size_bytes": 2572,
+      "sha256": "8733df2512f2ae8995b17db29e232c6ba76af544031df87a66b4f61f1be810fc",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/8733df2512f2ae89/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_config.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_preflight.json",
+      "size_bytes": 1725,
+      "sha256": "45463938562563ba8ce6ebeb702a73d664f1835c42de49d21bfb8821821b46f9",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/45463938562563ba/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_preflight.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_profile.json",
+      "size_bytes": 196723,
+      "sha256": "f568288fb5d0bf11bf1c7483a01864ff08ac7fcb1f4ad1343cf8ae78cc327f06",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/f568288fb5d0bf11/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_profile.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/db65bb7e8c1c73fe/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/db65bb7e8c1c73fe/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/db65bb7e8c1c73fe/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_history.json",
+      "size_bytes": 8750,
+      "sha256": "fa6c74a59545a5953b3de8a8eea56b860e2eaaa1e9a3a1cc4ff64cf9157b5834",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/fa6c74a59545a595/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_initialization.json",
+      "size_bytes": 346,
+      "sha256": "6371d8c66356a6926a8dd443269c8a371529ddc012e955b12e6f0a9c15d5f1fc",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6371d8c66356a692/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_val_subset_indices.json",
+      "size_bytes": 183092,
+      "sha256": "ce01d7e053c6f7a8413dcb02c98f420e6572351e473ad8802237f0137b4b60e7",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/ce01d7e053c6f7a8/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_val_subset_indices.json"
+    },
+    {
+      "path": "source_manifest.json",
+      "size_bytes": 182,
+      "sha256": "f5428f8fe9f6ba0432a649e2b3d3dd1d74eb05526dd420958ce6740ffdcf1718",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/f5428f8fe9f6ba04/source_manifest.json"
+    },
+    {
+      "path": "cache_provenance.json",
+      "size_bytes": 1341,
+      "sha256": "71ae3ba8ace15a8752c0fc872c3102705d5d5677b03f45c9478f65ee4d2d1dc2",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/71ae3ba8ace15a87/cache_provenance.json"
+    },
+    {
+      "path": "encoder_provenance.json",
+      "size_bytes": 3091,
+      "sha256": "bcc9c8b88f7c0bea177bcfe98f1e34d356f098f59fbe7a273068f77a8bc6735e",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/bcc9c8b88f7c0bea/encoder_provenance.json"
+    },
+    {
+      "path": "checkpoints/answer_vocab.json",
+      "size_bytes": 55654,
+      "sha256": "64179650b24273a9ec4f52d082121c3ffb45a56755373a2922a83ee62789037f",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/64179650b24273a9/checkpoints/answer_vocab.json"
+    },
+    {
+      "path": "checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_answer_vocab.json",
+      "size_bytes": 55654,
+      "sha256": "64179650b24273a9ec4f52d082121c3ffb45a56755373a2922a83ee62789037f",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/64179650b24273a9/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_answer_vocab.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_history.json",
+      "size_bytes": 8763,
+      "sha256": "4a54fd16cacdc26501b3e2060618271f5e1e4d5b83ba44bebe000a899cf16885",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/4a54fd16cacdc265/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_summary.json",
+      "size_bytes": 1109,
+      "sha256": "850f1849553487cbe9d3c6b36e89174714d302a6aa46edb0eb3ebb4a60e4381d",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/850f1849553487cb/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_val_predictions.npz",
+      "size_bytes": 965112,
+      "sha256": "a07f27fd78f00af14caff06d91955c20f5e8d6a1c31df3f4d98db4b75a90f5b1",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/a07f27fd78f00af1/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_history.json",
+      "size_bytes": 8746,
+      "sha256": "2011ac3e69472f9b1629f6b6bf736a755c2406f7c247781ddec819e92af50a39",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/2011ac3e69472f9b/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_summary.json",
+      "size_bytes": 1127,
+      "sha256": "ec81b299c0f800ba5174e5cce544e8f578b03b41d71fd4cf8203427acf005a7a",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/ec81b299c0f800ba/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_val_predictions.npz",
+      "size_bytes": 967790,
+      "sha256": "188a1ec49744128721e648af0340fc0b954c3239722295d65edf17a80e1298c4",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/188a1ec497441287/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_val_predictions.npz"
+    },
+    {
+      "path": "operational_resume_manifest.json",
+      "size_bytes": 12719,
+      "sha256": "6c1761a4d23f07f36b33623808a5fec724945b1915407cd03e57237051f5adbe",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6c1761a4d23f07f3/operational_resume_manifest.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_memory_preflight.json",
+      "size_bytes": 2263,
+      "sha256": "d098ff37278db1eebf4dbadcdab1994079d57de9a15fcafdf7654148f7a7c72e",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/d098ff37278db1ee/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_memory_preflight.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_memory_profile.json",
+      "size_bytes": 197256,
+      "sha256": "b508a350ba82bec85971577bb9341b612c020f11b37830e0a554f8cd2bc62c20",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/b508a350ba82bec8/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_memory_profile.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_initialization.json",
+      "size_bytes": 427,
+      "sha256": "6b537e6a33a34abbbb68ba06113a51b1c0722b83ee0844cc10eeba094d9872e1",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6b537e6a33a34abb/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_initialization.json",
+      "size_bytes": 427,
+      "sha256": "6b537e6a33a34abbbb68ba06113a51b1c0722b83ee0844cc10eeba094d9872e1",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6b537e6a33a34abb/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_initialization.json",
+      "size_bytes": 427,
+      "sha256": "6b537e6a33a34abbbb68ba06113a51b1c0722b83ee0844cc10eeba094d9872e1",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6b537e6a33a34abb/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_initialization.json",
+      "size_bytes": 346,
+      "sha256": "418c5036f64574449245738487a10cc0f9b4e4fc05a013835d5d1475628272f1",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/418c5036f6457444/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_initialization.json",
+      "size_bytes": 427,
+      "sha256": "29eb3ed6e53cf5546d7b4c57f81f055001cd5162cfa3e38e6656050fe656af3b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/29eb3ed6e53cf554/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_initialization.json",
+      "size_bytes": 427,
+      "sha256": "29eb3ed6e53cf5546d7b4c57f81f055001cd5162cfa3e38e6656050fe656af3b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/29eb3ed6e53cf554/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_initialization.json",
+      "size_bytes": 427,
+      "sha256": "29eb3ed6e53cf5546d7b4c57f81f055001cd5162cfa3e38e6656050fe656af3b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/29eb3ed6e53cf554/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_initialization.json",
+      "size_bytes": 346,
+      "sha256": "eca4479ba488c63b81e5ab7f2f6b6ea191553309d258739d287cb012a414c512",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/eca4479ba488c63b/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_initialization.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_summary.json",
+      "size_bytes": 1625,
+      "sha256": "4e2eecbd7359ac1458b2c4612120303d80a77685380b9abfd4ae0712c90811a7",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/4e2eecbd7359ac14/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_val_predictions.npz",
+      "size_bytes": 965481,
+      "sha256": "8132b558f321dc9906d0184d25378249acce7d3fdab686e57787c215e0719613",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/8132b558f321dc99/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_history.json",
+      "size_bytes": 8756,
+      "sha256": "802d9e8d478685a71d3f533041773b5e957a35046016dd7bfacce1d59b419810",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/802d9e8d478685a7/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_campaign.json",
+      "size_bytes": 15612,
+      "sha256": "d932c35b95b54aa1f32d69cd2703f0ba4e24a5414d7217b0f67ef92f5969e913",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/d932c35b95b54aa1/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_campaign.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_history.json",
+      "size_bytes": 8757,
+      "sha256": "836e40f445a5524a2bbc98c6bf66d99f49d654dd22ea97a8ca8ed4cbce56383f",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/836e40f445a5524a/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_summary.json",
+      "size_bytes": 1643,
+      "sha256": "e0a7723244591b7346e7f4eeed62c60a32b6691eb23a28e45ab60d18630dbdd0",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/e0a7723244591b73/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_val_predictions.npz",
+      "size_bytes": 965350,
+      "sha256": "468d5a7ede533c43490122964c544e4e9e39f83df5f4d1619efd3a5874e06dd9",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/468d5a7ede533c43/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_history.json",
+      "size_bytes": 8777,
+      "sha256": "8bda138edd5dd1311170709675eb0fd3c55a8095c04995ad7a9f148dd51ab4a4",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/8bda138edd5dd131/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_summary.json",
+      "size_bytes": 1658,
+      "sha256": "fa83f3963e76a97e2e0dd79de17942f1398bd76d3fcc17639152eee49a1d91f8",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/fa83f3963e76a97e/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_val_predictions.npz",
+      "size_bytes": 964859,
+      "sha256": "79524ad0445596a8114211b87dea6d366026c455499c7f4644365a894db7ae90",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/79524ad0445596a8/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_matched_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_summary.json",
+      "size_bytes": 1630,
+      "sha256": "ffdead0dff07c0ae020cb740236cbbdb8edd6411977540253ee30a7c63611a1e",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/ffdead0dff07c0ae/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_val_predictions.npz",
+      "size_bytes": 965373,
+      "sha256": "b7db1bf17380511cb7020d04e634f1e58c462ee9abe60d110d9f591092cabbf8",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/b7db1bf17380511c/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_asymmetric_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_history.json",
+      "size_bytes": 8724,
+      "sha256": "d2b20be083847b0a839693999c5cad12208dd9360a701a221fcce374ded6c7f9",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/d2b20be083847b0a/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_summary.json",
+      "size_bytes": 1657,
+      "sha256": "5fccca48e5c51bfd73d66a6bbd8d357fe7000759191ff91aa13d4f6b4cac7a3d",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/5fccca48e5c51bfd/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_val_predictions.npz",
+      "size_bytes": 966928,
+      "sha256": "b144e77dcce087d8b245335d18a0041c7331681b3b16a04d36bf2405b8c47504",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/b144e77dcce087d8/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_sequential_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_history.json",
+      "size_bytes": 8743,
+      "sha256": "56cec68fc508789e42b172c509a34f8fbd7f05155c8f81e30065a27ce67b8789",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/56cec68fc508789e/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_history.json",
+      "size_bytes": 8793,
+      "sha256": "08415daf31f5b2523e3d11b45a4ce842b6c034980dd39a8c5a1852d8c2bbee88",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/08415daf31f5b252/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_summary.json",
+      "size_bytes": 1653,
+      "sha256": "3e38aac67700fb8a9b6568b3949fc5195aa255aeaaca32dbef4521929406a01b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/3e38aac67700fb8a/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_val_predictions.npz",
+      "size_bytes": 966535,
+      "sha256": "203b851bff78f0519b1005af5221769d1f6d2f5aa077de510e78587be7d2250b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/203b851bff78f051/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s42_symmetric_single_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_history.json",
+      "size_bytes": 8750,
+      "sha256": "27d3fc0b1b5c12534472daef44f5741065588b3f25dee0894ba97bb222a0f262",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/27d3fc0b1b5c1253/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_summary.json",
+      "size_bytes": 1659,
+      "sha256": "747f2e73ba41b1dab9e2911ab387a350e3916d910b35ece80e97208767edf18e",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/747f2e73ba41b1da/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_val_predictions.npz",
+      "size_bytes": 964822,
+      "sha256": "6ceecee96bf5f203013e8c42f213c09b659f00aa92723beead9c355dfab28f9b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6ceecee96bf5f203/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_single_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_history.json",
+      "size_bytes": 8779,
+      "sha256": "be448d3b6fedf079dcb8d7c1ec507357aed872061485b88f89c992e7e9bbc7fd",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/be448d3b6fedf079/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_summary.json",
+      "size_bytes": 1672,
+      "sha256": "4bd92ce6ddf87e20b8615c84c3448aa459bb85e9633a57969282b0af2844fc49",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/4bd92ce6ddf87e20/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_val_predictions.npz",
+      "size_bytes": 967599,
+      "sha256": "6bb1ca6845b4d3b0256b6311e71fbe407aa62fb5bb4abe74038c364f89e8f477",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6bb1ca6845b4d3b0/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_sequential_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_summary.json",
+      "size_bytes": 1634,
+      "sha256": "819367012edc720f5dc4ae4283c0c986a986337481315ea0f7bca7e84e1cd83b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/819367012edc720f/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_val_predictions.npz",
+      "size_bytes": 965260,
+      "sha256": "e016630378c9738bf54e4a4a5b79659b699edeb64122b9e9d4f047112b132537",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/e016630378c9738b/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_asymmetric_val_predictions.npz"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_history.json",
+      "size_bytes": 8782,
+      "sha256": "7ffafe9e79ec31c08c1c887741fae992dea594e23136da41918628d8f2c47e6a",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/7ffafe9e79ec31c0/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_history.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_final_training_report.json",
+      "size_bytes": 17237,
+      "sha256": "90e3ec913c79d1ca2c07beebdb8bef7c782df28d6bbf135b125b824f040df989",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/90e3ec913c79d1ca/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_final_training_report.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_summary.json",
+      "size_bytes": 1662,
+      "sha256": "c9fc754716ee3f83ab894b74ce9a98d4d4bca5159cdcb4817a45db6023075aeb",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/c9fc754716ee3f83/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_summary.json"
+    },
+    {
+      "path": "metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_val_predictions.npz",
+      "size_bytes": 963098,
+      "sha256": "6111032ec04978ad98ba88601ed7a6e11a6ccc66d978de07b4e0c1719af1a77b",
+      "immutable_source": "runs/colab/acma-r1-shared-frozen-l4-20261117-ram/monitor/artifacts/snapshots/results/6111032ec04978ad/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s123_symmetric_matched_val_predictions.npz"
+    }
+  ],
+  "checkpoints": "Retained at the immutable_source campaign artifact paths; all 484 manifest receipts checked for SHA identity and local size. Large checkpoint hashes are the existing verified transfer receipts, not a new full rehash."
+}

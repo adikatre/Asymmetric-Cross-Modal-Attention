@@ -1,0 +1,59 @@
+{
+  "config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  },
+  "models": {
+    "symmetric_single": {
+      "train_samples_per_s": 3121.8969500921617,
+      "val_samples_per_s": 637.4322263838623,
+      "checkpoint_seconds": 0.10187694399792235,
+      "epoch_seconds": 155.20250059720922,
+      "full_val_seconds": 336.2773187920308,
+      "total_params": 6004664,
+      "fusion_params": 3153408,
+      "attention_calls": 2
+    },
+    "symmetric_sequential": {
+      "train_samples_per_s": 3199.108126244105,
+      "val_samples_per_s": 655.1910825133873,
+      "checkpoint_seconds": 0.12295936600276036,
+      "epoch_seconds": 151.4453786797623,
+      "full_val_seconds": 327.16257244789375,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 4
+    },
+    "asymmetric": {
+      "train_samples_per_s": 4203.496855356688,
+      "val_samples_per_s": 650.9945089417563,
+      "checkpoint_seconds": 0.1231500860012602,
+      "epoch_seconds": 119.04847262300716,
+      "full_val_seconds": 329.2715945460886,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 2
+    },
+    "symmetric_matched": {
+      "train_samples_per_s": 3056.158302281539,
+      "val_samples_per_s": 641.8345678801653,
+      "checkpoint_seconds": 0.12572393900336465,
+      "epoch_seconds": 158.12836975904926,
+      "full_val_seconds": 333.9707936080209,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 4
+    }
+  },
+  "elapsed_s": 115.83873981799843,
+  "projected_campaign_hours": 6.943815782751975,
+  "operational_resume": {
+    "io_backend": "exact_image_dedup_readonly_ram_v1",
+    "parent_config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+    "driver_sha256": "f3142fef738dfcc066f44164b08bf788bb96231d94ecc3c7f35f8365f17998ea",
+    "memory_module_sha256": "11c93aaf2bf3fd9d00656a6aa9d7e1d01714f71b84955ccaef37e1143785c972",
+    "timing_interpretation": "Training wall times span storage backends and cannot be attributed to architecture. The original synchronized GPU-only profile is unchanged."
+  }
+}

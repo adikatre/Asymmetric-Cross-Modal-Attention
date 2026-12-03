@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-11-18T10:06:24.048164+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "seed": 7,
+      "model": "symmetric_single",
+      "questions": 214354,
+      "recomputed_accuracy": 59.39002783078242,
+      "reported_accuracy": 59.390028149668964,
+      "absolute_difference": 3.188865420611364e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 7,
+      "model": "symmetric_sequential",
+      "questions": 214354,
+      "recomputed_accuracy": 60.31219396650069,
+      "reported_accuracy": 60.31219417785897,
+      "absolute_difference": 2.113582766583022e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 7,
+      "model": "asymmetric",
+      "questions": 214354,
+      "recomputed_accuracy": 59.859251637550756,
+      "reported_accuracy": 59.85925200826888,
+      "absolute_difference": 3.707181264189785e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 7,
+      "model": "symmetric_matched",
+      "questions": 214354,
+      "recomputed_accuracy": 59.227353002860504,
+      "reported_accuracy": 59.22735303161257,
+      "absolute_difference": 2.875206916996831e-08,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 42,
+      "model": "symmetric_matched",
+      "questions": 214354,
+      "recomputed_accuracy": 59.37761845169871,
+      "reported_accuracy": 59.377617842538655,
+      "absolute_difference": 6.091600539548381e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 42,
+      "model": "asymmetric",
+      "questions": 214354,
+      "recomputed_accuracy": 60.10118787546622,
+      "reported_accuracy": 60.10118797693266,
+      "absolute_difference": 1.0146643347752615e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 42,
+      "model": "symmetric_sequential",
+      "questions": 214354,
+      "recomputed_accuracy": 60.32003147190298,
+      "reported_accuracy": 60.32003153224339,
+      "absolute_difference": 6.034041177827021e-08,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 42,
+      "model": "symmetric_single",
+      "questions": 214354,
+      "recomputed_accuracy": 59.546731228761786,
+      "reported_accuracy": 59.546731415872664,
+      "absolute_difference": 1.8711087790279635e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 123,
+      "model": "symmetric_single",
+      "questions": 214354,
+      "recomputed_accuracy": 59.50381157290935,
+      "reported_accuracy": 59.50381178807712,
+      "absolute_difference": 2.1516777337637905e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 123,
+      "model": "symmetric_sequential",
+      "questions": 214354,
+      "recomputed_accuracy": 60.204474960358326,
+      "reported_accuracy": 60.2044749887489,
+      "absolute_difference": 2.8390573447723e-08,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 123,
+      "model": "asymmetric",
+      "questions": 214354,
+      "recomputed_accuracy": 59.84119739011997,
+      "reported_accuracy": 59.84119704401073,
+      "absolute_difference": 3.4610924615208205e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    },
+    {
+      "seed": 123,
+      "model": "symmetric_matched",
+      "questions": 214354,
+      "recomputed_accuracy": 58.937785281951214,
+      "reported_accuracy": 58.937785159129284,
+      "absolute_difference": 1.2282193040391576e-07,
+      "ordered_validation_ids_sha256": "410c90eb64b052bfbb4e1b92dd544ec19dd422d8d8ab9a7f319f00fad2418fe8"
+    }
+  ],
+  "scope": "Checks saved per-question scores against summaries and identical ordered validation IDs; does not independently rerun model inference or reconstruct targets from raw annotations."
+}

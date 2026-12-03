@@ -1,0 +1,52 @@
+{
+  "config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  },
+  "models": {
+    "symmetric_single": {
+      "train_samples_per_s": 316.03212933991483,
+      "val_samples_per_s": 685.2782596013756,
+      "checkpoint_seconds": 0.09310832300070615,
+      "epoch_seconds": 1391.4055925486698,
+      "full_val_seconds": 312.79848294718863,
+      "total_params": 6004664,
+      "fusion_params": 3153408,
+      "attention_calls": 2
+    },
+    "symmetric_sequential": {
+      "train_samples_per_s": 397.71842412171935,
+      "val_samples_per_s": 1514.6232789658884,
+      "checkpoint_seconds": 0.1272129560002213,
+      "epoch_seconds": 1100.7152873003522,
+      "full_val_seconds": 141.52297998902444,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 4
+    },
+    "asymmetric": {
+      "train_samples_per_s": 532.0839135966987,
+      "val_samples_per_s": 1547.22658754139,
+      "checkpoint_seconds": 0.1294825219993072,
+      "epoch_seconds": 824.3348180567482,
+      "full_val_seconds": 138.5407940414324,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 2
+    },
+    "symmetric_matched": {
+      "train_samples_per_s": 3755.6700315975645,
+      "val_samples_per_s": 465.9945949573715,
+      "checkpoint_seconds": 0.12853159900078026,
+      "epoch_seconds": 137.49658286577966,
+      "full_val_seconds": 459.9924598258673,
+      "total_params": 9158072,
+      "fusion_params": 6306816,
+      "attention_calls": 4
+    }
+  },
+  "elapsed_s": 440.1536004540003,
+  "projected_campaign_hours": 35.41690173838509
+}

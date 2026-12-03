@@ -1,0 +1,256 @@
+{
+  "format": "frozen_cache_operational_resume_v1",
+  "created_at": 1794985281.4795966,
+  "scientific_config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+  "original_source_fingerprints": {
+    "notebook_sha256": "fa207b73da1ced0aba02cad82172ec9f0470ef20d5040e9ef0e71759955a8706",
+    "entrypoint_sha256": "fe7140d62857d14fddf40c2f4289ef0bcd5498f20b80f1fc6af0f79808e50ce3"
+  },
+  "operational_sources": {
+    "/content/acma/source/tools/colab/cached_resume.py": "f3142fef738dfcc066f44164b08bf788bb96231d94ecc3c7f35f8365f17998ea",
+    "/content/acma/source/tools/colab/memory_features.py": "11c93aaf2bf3fd9d00656a6aa9d7e1d01714f71b84955ccaef37e1143785c972"
+  },
+  "adapted_cell_sha256": {
+    "1": "bf87039f22a37bfed6479422101c09b1eb5f2cd9180c4f717f50c9df88f90a09",
+    "3": "ca2504cc81eb844a0c701aaba88d3f466d5755f49fb3ced2fe37a02b06435be3",
+    "4": "edfa77edd503920fc76553af24e5f34bef72843667d4b8376ceef08c2096f145",
+    "6": "cc93dbda289b4579f74dcb2545553f1322414802df9cbfeb96483143f1f4b96b",
+    "8": "af264b19c1c768f8429a2a869270914f7f0408c3c3b345349933c1dfba298f10",
+    "14": "160b16c1ec8d8a765b0d7856f1909e77544e739bb3e38457b57e46f945599c96",
+    "16": "0976e0ae7c6b80e5893fac279e4d96b633ebbf3ba28fe403c3d4cee80ced6bc5",
+    "18": "aba3cc0580a8c03ed519e0df4cf63e1612465d4d7484568c540a5cd4a10f00e9",
+    "25": "261f8df410acd4e6ca460c7508c3c88523e23990fa2454b24584a7cf9c2859c2",
+    "26": "33f54d06a4bcc3f3cbeaa962729fe3a143aaca10a615dde3e5a38759beb293d8",
+    "27": "5febe1643008e18c4f367d3ce5de4d155d1ef4b61c6551f2cf8b592e8abcfb91"
+  },
+  "original_epoch_loaders_sha256": "fb6fa67103db43c212aceec5d542dc57f20d18f60188b3c9d0654302685a8cad",
+  "original_control_extension_sha256": "7dea961799d956d9c194efa304d06c63d05677dbbea6d8c65160083212fb071c",
+  "io_backend": "exact_image_dedup_readonly_ram_v1",
+  "resume_granularity": "epoch_boundary",
+  "timing_interpretation": "Training wall times span storage backends and cannot be attributed to architecture. The original synchronized GPU-only profile is unchanged.",
+  "preserved_completed_runs": "Existing completed summaries retain their original source identities, numeric values, and row-reader timing records.",
+  "scientific_changes": [],
+  "durability": "This manifest proves local input checks only; external backup is separately verified.",
+  "inputs": [
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_config.json",
+      "sha256": "8733df2512f2ae8995b17db29e232c6ba76af544031df87a66b4f61f1be810fc"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_answer_vocab.json",
+      "sha256": "64179650b24273a9ec4f52d082121c3ffb45a56755373a2922a83ee62789037f"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_val_predictions.npz",
+      "sha256": "a07f27fd78f00af14caff06d91955c20f5e8d6a1c31df3f4d98db4b75a90f5b1"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_val_subset_indices.json",
+      "sha256": "ce01d7e053c6f7a8413dcb02c98f420e6572351e473ad8802237f0137b4b60e7"
+    },
+    {
+      "path": "/content/acma/source/outputs/results/frozen_encoder/metrics/clipB32_224_frozen_top3000_directional_parallel_v1_8d4983bd4bfe_s123_initialization.json",
+      "sha256": "0f0495af793c5c8ce946c196b6039859e479ca55a94c91143339b5a1afe363ec"
+    },
+    {
+      "path": "/content/acma/source/outputs/results/frozen_encoder/metrics/clipB32_224_frozen_top3000_directional_parallel_v1_8d4983bd4bfe_s42_initialization.json",
+      "sha256": "7eaff4276b5b0171196ecb5bf1786e0963d6d4580f9e95dff5be960f41e4e229"
+    },
+    {
+      "path": "/content/acma/source/outputs/results/frozen_encoder/metrics/clipB32_224_frozen_top3000_directional_parallel_v1_8d4983bd4bfe_s7_initialization.json",
+      "sha256": "fd7cdb23d036ebb11d3db594099dc54dae17358ed040b18f208769ddba5f5701"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_initialization.json",
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_initialization.json",
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_initialization.json",
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_initialization.json",
+      "sha256": "6371d8c66356a6926a8dd443269c8a371529ddc012e955b12e6f0a9c15d5f1fc"
+    },
+    {
+      "path": "/content/acma/data/vqa_frozen_features_dcfce3a81574.h5",
+      "sha256": "c21854775d9073be9fc869c5d7c4b20eb5b1cb6e1e954513b1d4a6034be0754c",
+      "size_bytes": 77632514644
+    }
+  ],
+  "restored_training_inputs": [
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_preflight.json",
+      "size_bytes": 1725,
+      "sha256": "45463938562563ba8ce6ebeb702a73d664f1835c42de49d21bfb8821821b46f9"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_profile.json",
+      "size_bytes": 196723,
+      "sha256": "f568288fb5d0bf11bf1c7483a01864ff08ac7fcb1f4ad1343cf8ae78cc327f06"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_history.json",
+      "size_bytes": 7296,
+      "sha256": "bfc2a32256f49af650c8c03e05676991c1eb291553b24f02654fe625f15570d7"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_matched_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_history.json",
+      "size_bytes": 8763,
+      "sha256": "4a54fd16cacdc26501b3e2060618271f5e1e4d5b83ba44bebe000a899cf16885"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_initialization.json",
+      "size_bytes": 427,
+      "sha256": "db65bb7e8c1c73fe3faf3e686b941ae6913a6f84d5f734f576b01e95d3a14d1a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_summary.json",
+      "size_bytes": 1127,
+      "sha256": "ec81b299c0f800ba5174e5cce544e8f578b03b41d71fd4cf8203427acf005a7a"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_val_predictions.npz",
+      "size_bytes": 967790,
+      "sha256": "188a1ec49744128721e648af0340fc0b954c3239722295d65edf17a80e1298c4"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_history.json",
+      "size_bytes": 8750,
+      "sha256": "fa6c74a59545a5953b3de8a8eea56b860e2eaaa1e9a3a1cc4ff64cf9157b5834"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_initialization.json",
+      "size_bytes": 346,
+      "sha256": "6371d8c66356a6926a8dd443269c8a371529ddc012e955b12e6f0a9c15d5f1fc"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_summary.json",
+      "size_bytes": 1109,
+      "sha256": "850f1849553487cbe9d3c6b36e89174714d302a6aa46edb0eb3ebb4a60e4381d"
+    },
+    {
+      "path": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_val_predictions.npz",
+      "size_bytes": 965112,
+      "sha256": "a07f27fd78f00af14caff06d91955c20f5e8d6a1c31df3f4d98db4b75a90f5b1"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_answer_vocab.json",
+      "size_bytes": 55654,
+      "sha256": "64179650b24273a9ec4f52d082121c3ffb45a56755373a2922a83ee62789037f"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_best.pt",
+      "size_bytes": 36656747,
+      "sha256": "c448c955ab5235ddb48734ee1b0e6213d12412bfcea08b4171164aa93c44dc94"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_asymmetric_latest.pt",
+      "size_bytes": 109984379,
+      "sha256": "29691a47ec3bd0624f49bfac894e92322e51edcd44f6e5ddf1147d9fe59ef4ea"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_best.pt",
+      "size_bytes": 36656975,
+      "sha256": "674290b1a419384cd76bc6f83cbd834641bd4c9485f548f7271dd8e7d16afe4b"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_sequential_latest.pt",
+      "size_bytes": 109986091,
+      "sha256": "2142dc7166771cf23c0c41cdecc0624987d8783e08e0f25af1e3a9e9b2c302b5"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_best.pt",
+      "size_bytes": 24035649,
+      "sha256": "c4d373fb2ee17e7dd6a089f6c1f78a68a484aa414157a4c6d4c0499e3689d637"
+    },
+    {
+      "path": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_latest.pt",
+      "size_bytes": 72118677,
+      "sha256": "a1de9d6e6859bc887d998834486ef80877c4885272dc87ee6996282ab8aa403b"
+    }
+  ],
+  "operational_resume": {
+    "io_backend": "exact_image_dedup_readonly_ram_v1",
+    "parent_config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+    "driver_sha256": "f3142fef738dfcc066f44164b08bf788bb96231d94ecc3c7f35f8365f17998ea",
+    "memory_module_sha256": "11c93aaf2bf3fd9d00656a6aa9d7e1d01714f71b84955ccaef37e1143785c972",
+    "timing_interpretation": "Training wall times span storage backends and cannot be attributed to architecture. The original synchronized GPU-only profile is unchanged."
+  },
+  "memory_cache": {
+    "io_backend": "exact_image_dedup_readonly_ram_v1",
+    "chunk_rows": 512,
+    "unique_image_rows": 123262,
+    "image_row_capacity": 130000,
+    "stored_array_bytes": 37225629288,
+    "allocated_array_capacity_bytes": 37743107688,
+    "shapes": {
+      "train": {
+        "image_features": [
+          435073,
+          50,
+          768
+        ],
+        "text_features": [
+          435073,
+          20,
+          768
+        ],
+        "attention_mask": [
+          435073,
+          20
+        ],
+        "answer_target": [
+          435073,
+          3000
+        ]
+      },
+      "val": {
+        "image_features": [
+          214354,
+          50,
+          768
+        ],
+        "text_features": [
+          214354,
+          20,
+          768
+        ],
+        "attention_mask": [
+          214354,
+          20
+        ],
+        "answer_target": [
+          214354,
+          3000
+        ]
+      }
+    },
+    "image_equality": "sha256_then_full_byte_equality",
+    "array_writes": "read_only_after_load",
+    "worker_memory": "Linux fork copy-on-write",
+    "batch_tensors": "private row copies; original float16/float16/int64/float32"
+  },
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  },
+  "answer_priors_sha256": "f33571fd8b110340d4f14f3fefbc15d7ee95fcac526ec755b541334990caa156",
+  "validation_subset_verified": true,
+  "initialization_verified": true
+}

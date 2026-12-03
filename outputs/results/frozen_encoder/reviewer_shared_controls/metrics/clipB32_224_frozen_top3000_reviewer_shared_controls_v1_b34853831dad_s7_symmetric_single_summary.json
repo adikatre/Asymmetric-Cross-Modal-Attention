@@ -1,0 +1,26 @@
+{
+  "seed": 7,
+  "model_type": "symmetric_single",
+  "run_name": "clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single",
+  "config_sha256": "b34853831dadf4cc53171773c6c4aa8e4e1d482bce10ca8ed570cab3247bd747",
+  "metric_version": "vqa_official_leave_one_out_v1",
+  "epochs_completed": 12,
+  "stopped_early": false,
+  "best_epoch": 12,
+  "best_subset_vqa_acc": 59.64400024414063,
+  "full_val_metrics": {
+    "val_loss": 0.0011595333433387508,
+    "val_vqa_acc": 59.390028149668964,
+    "val_vqa_acc_top1000": 58.9807982670642
+  },
+  "full_val_questions": 214354,
+  "training_gpu_hours": 3.418112493695278,
+  "evaluation_gpu_hours": 0.018826804664722658,
+  "checkpoint": "/content/acma/output/checkpoints/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_best.pt",
+  "predictions": "/content/acma/output/metrics/clipB32_224_frozen_top3000_reviewer_shared_controls_v1_b34853831dad_s7_symmetric_single_val_predictions.npz",
+  "runtime": {
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.0+cu130",
+    "transformers_version": "5.17.0"
+  }
+}
