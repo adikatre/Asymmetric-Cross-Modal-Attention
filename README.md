@@ -7,11 +7,12 @@ encoders for VQA v2.0. For CLEVR and Flikr30k, the ViT-B/16 vision encoder is us
 
 ## Key Files
 
-| Setting | Source notebook | Executed experiment record | Primary report | Single-shared baseline |
-| --- | --- | --- | --- | --- |
-| VQA v2.0: Frozen encoders | [Frozen notebook](notebooks/train_evaluate_visualize_colab_frozen_5_gcp.ipynb) | [Frozen executed notebook](outputs/results/frozen_encoder/train_evaluate_visualize_colab_frozen_5_gcp.executed.ipynb) | [Frozen final report (json)](outputs/results/frozen_encoder/metrics/clipB32_224_frozen_top3000_directional_parallel_v1_8d4983bd4bfe_final_training_report.json) | [Single-shared notebook](notebooks/vqa_v2_single_shared_baseline.ipynb) |
-| VQA v2.0: Fully fine-tuned encoders | [Unfrozen notebook](notebooks/train_evaluate_visualize_colab_unfrozen_5_gcp_s7.ipynb) | [Unfrozen executed notebook](outputs/results/unfrozen_encoder/train_evaluate_visualize_colab_unfrozen_5_gcp_s7.continuation.executed.ipynb) | [Unfrozen final report (json)](outputs/results/unfrozen_encoder/metrics/clipB32_224_fullft_top3000_directional_parallel_v1_ccb164279e25_final_training_report.json) | — |
-| Flickr30k | [Flickr30k notebook](notebooks/flickr30k_final.ipynb) | — | — | — |
+| Experiment | Notebook | Output |
+| --- | --- | --- |
+| VQA v2.0: Frozen encoders | [Source](notebooks/train_evaluate_visualize_colab_frozen_5_gcp.ipynb) · [Executed](outputs/results/frozen_encoder/train_evaluate_visualize_colab_frozen_5_gcp.executed.ipynb) | [Final report (JSON)](outputs/results/frozen_encoder/metrics/clipB32_224_frozen_top3000_directional_parallel_v1_8d4983bd4bfe_final_training_report.json) · [Figures](outputs/results/frozen_encoder/figures/) · [EvalAI](outputs/evalai_submissions/frozen_encoder/) |
+| VQA v2.0: Fully fine-tuned encoders | [Source](notebooks/train_evaluate_visualize_colab_unfrozen_5_gcp_s7.ipynb) · [Executed](outputs/results/unfrozen_encoder/train_evaluate_visualize_colab_unfrozen_5_gcp_s7.continuation.executed.ipynb) | [Final report (JSON)](outputs/results/unfrozen_encoder/metrics/clipB32_224_fullft_top3000_directional_parallel_v1_ccb164279e25_final_training_report.json) · [Figures](outputs/results/unfrozen_encoder/figures/) · [EvalAI](outputs/evalai_submissions/unfrozen_encoder/) |
+| VQA v2.0: Single-shared baseline | [Source](notebooks/vqa_v2_single_shared_baseline.ipynb) | — |
+| Flickr30k | [Source](notebooks/flickr30k_final.ipynb) | — |
 
 ## ## Reproducing the experiments
 
