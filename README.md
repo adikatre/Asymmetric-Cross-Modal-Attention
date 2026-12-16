@@ -15,7 +15,7 @@ encoders for VQA v2.0. For CLEVR and Flikr30k, the ViT-B/16 vision encoder is us
 | Flickr30k | [Source](notebooks/flickr30k.ipynb) | - |
 | CLEVR          | [Source](notebooks/clevr.ipynb)                                    | -  |
 
-## ## Reproducing the experiments
+## Reproducing the experiments
 
 The notebooks were run on a single NVIDIA A100-40GB, and some were run on a single NVIDIA L4. Full reproduction requires
 the VQA v2 images, questions, and annotations; datasets, pretrained model weights, and
